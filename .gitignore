@@ -1,0 +1,20 @@
+# Dataset — download from Kaggle manually
+data/
+
+# Model weights
+saved_models/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
